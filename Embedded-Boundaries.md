@@ -4,5 +4,15 @@ Logical description of he -ve, +ve, and zero (wall value)
 
 2) inside/outside
 
+3) Boundary condition types 
+type vs types ...
+
+
+
+4) 
 Simple example and tips 
 
+5) Surface charge density - add not implemented error
+
+6) Conductor - without specifying the optional components it sets the surface charge/surface current density to values required to enforce PERFECT ELECTRIC CONDUCTOR. only applicable when Maxwell field ENABLED and not for POISSON SOLVE FIELD i.e. static=1. 
+Notes: see Source/states/Eulerian/field/bc/MFP_field_bc.cpp
