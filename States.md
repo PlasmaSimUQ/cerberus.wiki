@@ -2,12 +2,17 @@ Cerberus' main purpose is to solve the multifluid plasma equations with select m
 
 # Eulerian 
 ## Field 
+### Boundary conditions 
 
 ## Hydrodynamic
+### Boundary conditions 
 
 ## Magnetohydrodynamic 
+### Boundary conditions 
 
 # Lagrangian
 ## Tracer particles 
+### Boundary conditions 
 
 ## Particle-in-Cell state 
+### Boundary conditions 
