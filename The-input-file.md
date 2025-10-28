@@ -1,3 +1,5 @@
+"Under construction..."
+
 # AMReX Options 
 The standard AMReX options that are available through Cerberus are set in the top level of the inputs file. All of the options and defaults are listed below. 
 
@@ -12,6 +14,16 @@ Examples are given in the cerberus/Exec/testing/ directory.
 ## Non-standard AMReX options
 Options and defaults
 amr.check_archive = [0,1]  -- archive level data within a checkpoint folder with the aid of the system tar utility
+
+## General settings 
+verbosity = 0
+linear_solver_verbosity = 0
+
+## Time integration
+cfl = 0.3 
+time_integration_scheme = 'strang', 
+force_dt = 1.0
+
 
 ## Reference conditions 
 Cerberus solves the non-dimensional set of multifluid plasma equations. There are generally two ways to set the non-dimensionalisation but ultimately it is the user's responsibility 
@@ -41,11 +53,17 @@ E_ref
 
 The full options can be found in the function MFP::update_ref() within MFP_config.cpp
 
+## States
+The states define which class of conserved properties are evolved. The types of states are hydro states, field states, and particle states. See section
 
 
 
+## Actions 
+The actions generally concern the interactions between states and any physics the user wants to include in the problem. These include interactions between states e.g. Lorentz forces, collisional effects like the implementation of the Braginskii classical transport model, of the wall emission physics useful for plasma sheath simulations.  
 
 
+## Embedded boundaries
+Embedded boundaries allow Cerberus the extremely useful capability of modelling complex geometries and flow disturbances like walls, electrodes, and others. 
 
 
 
