@@ -1,5 +1,12 @@
 *Under construction*
 
+# Settings 
+
+# Geometry 
+
+# Boundary conditions 
+
+
 -- refine around cutcells
 refine_cutcells = false
 
