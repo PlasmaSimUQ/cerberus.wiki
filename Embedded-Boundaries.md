@@ -1,5 +1,9 @@
 *Under construction*
 
+-- refine around cutcells
+refine_cutcells = false
+
+To come...
 Logical description of he -ve, +ve, and zero (wall value)
 
 1) and/or 
@@ -10,9 +14,7 @@ Logical description of he -ve, +ve, and zero (wall value)
 type vs types ...
 
 
-
-4) 
-Simple example and tips 
+4) Simple example and tips 
 
 5) Surface charge density - add not implemented error
 
