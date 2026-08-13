@@ -18,11 +18,11 @@ https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=fuOzgnGBXUixCzja5-0UqP9
 ## Python environments have generally superseded the old conda environment approach, they still work but you may benefit from a python environment. Still, you can use an AI to transcribe my old instructions into a python environment format. Really you just need the python environment equivalent of the following:
 
 ``
-#create an environment from specific packages ...
-conda create -n cerberus_python python=3.10.12 numpy=1.26.4 scipy=1.12.0 matplotlib=3.5.1
-conda activate cerberus_python
+#create an environment from specific packages
+``conda create -n cerberus_python python=3.10.12 numpy=1.26.4 scipy=1.12.0 matplotlib=3.5.1
+``conda activate cerberus_python
 Otherwise put this file into an AI and ask it to give you python environment instructions: cerberus/Exec/python_analysis/install_conda.sh 
-``
+
 
 >Go to testing directory and run tests (cerberus/Exec/testing/)
 `python run_tests.py`
