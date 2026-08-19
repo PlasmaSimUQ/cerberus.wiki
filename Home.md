@@ -20,14 +20,14 @@ Read the README.md and GETTING_STARTED.md documents. Don't forget to initialise 
 
 **NOTE** the EBGeometry has recently been updated to a version that has clashes with the cerberus usage. Checkout the following commit from EBGeometry which is compatible with the existing functions used by cerberus. 
 
-EBGeometry compatible commit 
+EBGeometry compatible commit  
 commit 6736d5166c9a31a1f844533486654cc229cf317e (HEAD -> main, origin/main, origin/HEAD)  
 Author: Robert Marskar <robert.marskar@sintef.no>  
 Date:   Mon Mar 2 11:23:18 2026 +0100  
 Fix bug in VTK binary reader (#87)  
 
 Go to the EBgeometry home and run 
-'''git checkout 6736d5166c9a31a1f844533486654cc229cf317e '''
+```git checkout 6736d5166c9a31a1f844533486654cc229cf317e```
 
 Then link the EBGeometry directory to ceberus using a Make.local (copy the existing Make.local.template to a file called Make.local and edit the EBGEOMETRY_HOME path variable). 
 ## Install dependencies
