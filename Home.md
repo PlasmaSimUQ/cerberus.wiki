@@ -16,7 +16,8 @@ Install Paraview or VisIt from LLNL (recommended but steeper learning curve) on 
 "git clone" the project into a directory (folder) on your machine or on the cluster directory. 
 
 ## README.md!!!!!!
-Read the README.md and GETTING_STARTED.md documents. Don't forget to initialise submodules and link the EBGeometry module. 
+Read the README.md and GETTING_STARTED.md documents. Don't forget to initialise submodules and link the EBGeometry module. To initialise submodules run:  
+>```git submodule update --init --recursive```
 
 **NOTE** the EBGeometry has recently been updated to a version that has clashes with the cerberus usage. Checkout the following commit from EBGeometry which is compatible with the existing functions used by cerberus. 
 
